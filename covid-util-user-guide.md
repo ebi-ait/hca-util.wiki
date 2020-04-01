@@ -134,7 +134,6 @@ To upload all files in your current working directory, you specify the `-a` flag
 
 ```
  covid-util upload -a
-
 ```
 
 For example:
