@@ -98,7 +98,7 @@ Valid credentials
 The actions below are only available to administrators. However, as an administrator you will also often want to perform user actions, such as listing the contents of an upload area or download its files. For these actions, please read the [[covid-util user guide]].
 
 ## Create an upload area
-One of your chief tasks as an administrator will be to create upload areas that you can pass on to users wish to upload data.
+One of your chief tasks as an administrator will be to create upload areas that you can pass on to users who wish to upload data.
 
 To create an upload area run the `create` command replacing UPLOAD_AREA_NAME with a name of your choice. This will create an upload area with upload (u) and delete (x) permissions for the user, by default (admin will always have full permissions).
 
