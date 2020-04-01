@@ -97,7 +97,7 @@ Valid credentials
 # Actions
 The actions below are only available to administrators. However, as an administrator you will also often want to perform user actions, such as listing the contents of an upload area or download its files. For these actions, please read the [[covid-util user guide]].
 
-## Creating an upload area
+## Create an upload area
 One of your chief tasks as an administrator will be to create upload areas that you can pass on to users wish to upload data.
 
 To create an upload area run the command
