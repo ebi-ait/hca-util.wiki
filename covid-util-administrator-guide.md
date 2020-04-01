@@ -100,36 +100,45 @@ The actions below are only available to administrators. However, as an administr
 ## Create an upload area
 One of your chief tasks as an administrator will be to create upload areas that you can pass on to users wish to upload data.
 
-To create an upload area run the command
-This will be default create an upload area with upload (u) and delete (x) permissions for the user (admin will always have full permissions).
+To create an upload area run the 'create' command replacing UPLOAD_AREA_NAME with a name of your choice. This will create an upload area with upload (u) and delete (x) permissions for the user, by default (admin will always have full permissions).
+
+```
+covid-util create UPLOAD_AREA_NAME
+```
+
+This will look something like this:
 
 ```
 $ covid-util create UPLOAD_AREA_NAME
 Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and 
 name UPLOAD_AREA_NAME
 ```
-Replace UPLOAD_AREA_NAME with a name of your choice.
 
-To create an upload area with different permissions run the command
+To create an upload area with different permissions, you specify the '-p' flag as follows:
 
 ```
-$ covid-util create UPLOAD_AREA_NAME -p {u,ud,ux,udx}
+covid-util create UPLOAD_AREA_NAME -p {u,ud,ux,udx}
 
 -p {u,ud,ux,udx}   allowed actions (permissions) on new area. u for
                      upload, x for delete and d for download. Default is ux
+```
 
+This would look something like this:
+
+```
+$ covid-util create UPLOAD_AREA_NAME -p udx
 Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and 
 name UPLOAD_AREA_NAME
 ```
 
-As you can see above, this returns a UUID for that user area. **The UUID is used to uniquely identify the area and is the ID that you now need to send to the user.** The name is just for tracking purposes as different upload areas can have the same name.
+As you can see above, this returns a UUID for that user upload area. **The UUID is used to uniquely identify the area and is the ID that you now need to send to the user.** The name is just for tracking purposes as different upload areas can have the same name.
 
 **Please note:**
 
-**The user will be able to upload, download and delete data from any area for which they know the UUID. UUIDs are impossible to guess, so as long as a particular area's UUID is not widely distributed it will be secure. However, it also means that if the user does pass that upload area UUID on to somebody else, that second user will also be able to upload/download/delete from that area as long as they also know the user access credentials.**
+**The user will be able to upload, and in some cases download and delete data from any area for which they know the UUID. UUIDs are impossible to guess, so as long as a particular area's UUID is not widely distributed it will be secure. However, it also means that if the user does pass that upload area UUID on to somebody else, that second user will also be able to upload/download/delete from that area as long as they also know the user access credentials.**
 
 ## List all upload areas
-You may want to list all the HCA upload areas. To do this you can use a switch on the list command, as below:
+You may want to list all the covid upload areas. To do this you can use a switch on the list command, as below:
 
 ```
 $ covid-util list -b
