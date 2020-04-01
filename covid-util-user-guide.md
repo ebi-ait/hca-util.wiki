@@ -142,7 +142,7 @@ To check if all the files you expected to upload are present in your upload area
 This should look something like: 
 
 ```
-covid-util list
+$ covid-util list
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R2.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
