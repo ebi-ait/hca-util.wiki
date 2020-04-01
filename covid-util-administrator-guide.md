@@ -100,7 +100,7 @@ The actions below are only available to administrators. However, as an administr
 ## Create an upload area
 One of your chief tasks as an administrator will be to create upload areas that you can pass on to users wish to upload data.
 
-To create an upload area run the 'create' command replacing UPLOAD_AREA_NAME with a name of your choice. This will create an upload area with upload (u) and delete (x) permissions for the user, by default (admin will always have full permissions).
+To create an upload area run the `create` command replacing UPLOAD_AREA_NAME with a name of your choice. This will create an upload area with upload (u) and delete (x) permissions for the user, by default (admin will always have full permissions).
 
 ```
 covid-util create UPLOAD_AREA_NAME
@@ -114,7 +114,7 @@ Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and
 name UPLOAD_AREA_NAME
 ```
 
-To create an upload area with different permissions, you specify the '-p' flag as follows:
+To create an upload area with different permissions, you specify the `-p` flag as follows:
 
 ```
 covid-util create UPLOAD_AREA_NAME -p {u,ud,ux,udx}
