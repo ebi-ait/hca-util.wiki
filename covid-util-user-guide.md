@@ -110,7 +110,13 @@ You are now ready to upload files to your upload area!
 
 Once your upload area is selected you can use the `upload` command to upload the files related to your project into the upload area. 
 
-To upload a single file or space-separated list of files use the `-f` alongside the `upload` command. If files have spaces they must be escaped or enclosed in quotes. This would look something like:
+To upload a single file or space-separated list of files use the `-f` alongside the `upload` command. If files have spaces they must be escaped or enclosed in quotes.
+
+```
+ covid-util upload -f /path/to/file/
+```
+
+ This would look something like:
 
 ```
 $ covid-util upload -f /path/to/file/sample1_R1.fastq.gz
@@ -125,6 +131,13 @@ Uploading...
 ```
 
 To upload all files in your current working directory, you specify the `-a` flag as follows:
+
+```
+ covid-util upload -a
+
+```
+
+For example:
 
 ```
 $ covid-util upload -a
