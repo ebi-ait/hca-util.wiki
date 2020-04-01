@@ -4,7 +4,7 @@ This is documentation for using the `covid-util` data upload and management tool
 
 If you are a user looking to upload data, please read the [[covid-util user guide]].
 
-If you are an administrator, please read the [[covid-util administrator guide]].
+If you are an administrator looking to administrate upload areas, please read the [[covid-util administrator guide]].
 
 If you have any bug reports or feature requests please submit them as an [[issue|https://github.com/ebi-ait/hca-util/issues]].
 
