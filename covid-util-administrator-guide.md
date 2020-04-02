@@ -1,5 +1,4 @@
-# Why this document?
-`covid-util` is a command line based tool that assists with data upload to HCA upload areas. There are two types of users
+`covid-util` is a command line based tool that assists with data upload to AWS upload areas. There are two types of users
 
 * **Administrators** who can create upload areas, list them and delete them and
 * **Users** who can upload files to areas given to them by administrators.
