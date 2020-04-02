@@ -1,11 +1,9 @@
 `covid-util` is a command line based tool that assists with data upload to AWS upload areas. There are two types of users
 
-* **Administrators** who can create upload areas, list them and delete them and
+* **Administrators** who can perform all commands including creating, listing and deleting upload areas
 * **Users** who can upload files to areas given to them by administrators.
 
-Administrators can also do everything a user can do.
-
-This document is a guide for administrators. If you are a user or an administrator who wants to perform user actions please instead read the [[covid-util user guide]].
+This document is a guide for administrators. If you are a user please instead read the [[covid-util user guide]].
 
 # Prerequisites
 To be able to use `covid-util` you will need:
@@ -153,11 +151,11 @@ As mentioned above ux refers to the permissions of the upload area for the user,
 _Note that within the system itself currently the only human-readable way to identify an area is through its name. As an administrator team, you may want to keep a spreadsheet of further details noting the purpose of different upload areas. A future iteration of `covid-util` may be able to keep additional details_
 
 ## Delete an upload area
-Once you're sure that an upload area is no longer required you will want to delete it. For example, when all uploaded files have sucessfully entered archives.
+Once you're sure that an upload area is no longer required you will want to delete it. For example, when all uploaded files have successfully entered archives.
 
-**Please make every effort to delete upload areas that are no longer required. This is so that a) it's easier to see which areas are actually in use and b) to reduce storage costs. Hence, this is particularly important for upload areas that contain a large amount of data**
+**Please take great care when executing a delete command. No backups are being kept for upload areas so when it's gone, it's gone!**
 
-To delete an area, select it an then run the delete command. For example,
+To delete an area, select it and then run the delete command. For example,
 
 ```
 $ covid-util select c31944a3-483f-47e7-862d-20085a539f51
@@ -180,4 +178,4 @@ c31944a3-483f-47e7-862d-20085a539f51/ ux  pi-micklem-area
 ```
 For more information about the select command please read the [[covid-util user guide]].
 
-**Please take great care when executing this command. No backups are being kept for upload areas so when it's gone, it's gone!**
+**Please make every effort to delete upload areas that are no longer required. This is so that a) it's easier to see which areas are actually in use and b) to reduce storage costs. Hence, this is particularly important for upload areas that contain a large amount of data**
