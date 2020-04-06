@@ -1,1 +1,0 @@
-Moved to https://github.com/ebi-ait/covid-util/wiki/covid-util-administrator-guide
